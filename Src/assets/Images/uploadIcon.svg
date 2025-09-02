@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="19" viewBox="0 0 20 19" fill="none">
+  <path d="M19 12.4795V16.16V18.0005L17 18.0003H3H1V16.16V12.4795" stroke="#FAFAFA" stroke-width="1.76" stroke-linecap="square"/>
+  <mask id="path-2-inside-1_25_9854" fill="white">
+    <path d="M16 5.52077L10 0L4 5.52077"/>
+  </mask>
+  <path d="M14.8083 6.81592L16.1034 8.00763L18.4869 5.41732L17.1917 4.22561L14.8083 6.81592ZM10 0L11.1917 -1.29516C10.5181 -1.91495 9.48188 -1.91495 8.80829 -1.29516L10 0ZM2.80829 4.22561L1.51313 5.41732L3.89655 8.00763L5.19171 6.81592L2.80829 4.22561ZM17.1917 4.22561L11.1917 -1.29516L8.80829 1.29516L14.8083 6.81592L17.1917 4.22561ZM8.80829 -1.29516L2.80829 4.22561L5.19171 6.81592L11.1917 1.29516L8.80829 -1.29516Z" fill="#FAFAFA" mask="url(#path-2-inside-1_25_9854)"/>
+  <path d="M10 1.63867V12.6802" stroke="#FAFAFA" stroke-width="1.76" stroke-linecap="square" stroke-linejoin="round"/>
+</svg> 

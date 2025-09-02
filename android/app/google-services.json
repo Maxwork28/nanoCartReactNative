@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "64596240976",
+    "project_id": "thenanokart-8633e",
+    "storage_bucket": "thenanokart-8633e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:64596240976:android:6f6dccc222a161bd1cbf55",
+        "android_client_info": {
+          "package_name": "com.nanocart"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "64596240976-m9kaign69rcm732hn15sga2a8lgdqnf6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nanocart",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "64596240976-71n6v3bms77olhoo4c4vs8strnvan54i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCP2GjppH0cMtkkZuWWkIKbv6QISauYuUM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "64596240976-71n6v3bms77olhoo4c4vs8strnvan54i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
